@@ -1,22 +1,16 @@
 "use client";
 import React, { useEffect, useState } from "react";
 import CategoryCard from "@/components/CategoryCard";
-import { getProducts, getCategories } from "@/lib/api";
+import { getCategories } from "@/lib/api";
+import { Category } from "@/lib/types";
 
 import "./categories.css";
-
-
-interface Category {
-  id: number;
-  name: string;
-  image: string;
-}
 
 export default function Categories() {
   const [categories, setCategories] = useState<Category[]>([]);
 
   useEffect(() => {
-    const data = getCategories(); // لو synchronous
+    const data = getCategories(); // جلب البيانات من api
     setCategories(data);
   }, []);
 
@@ -24,7 +18,7 @@ export default function Categories() {
     <div className="categories-container">
       <h1 className="categories-title">الأقسام</h1>
       <div className="categories-grid">
-        {categories.map(c => (
+        {categories.map((c) => (
           <CategoryCard key={c.id} category={c} />
         ))}
       </div>

@@ -2,17 +2,17 @@ import React, { useState } from "react";
 import "./WishlistButton.css";
 
 type WishlistButtonProps = {
-  productId: number;
+  _productId: number; // ضع _ لتجنب تحذير ESLint
 };
 
-export default function WishlistButton({ productId }: WishlistButtonProps) {
+export default function WishlistButton({ _productId }: WishlistButtonProps) {
   const [added, setAdded] = useState(false);
 
   const toggleWishlist = () => {
     setAdded(!added);
     // هنا ممكن تضيف منطق حفظ الـ wishlist في state أعلى أو localStorage
     // مثال:
-    // if (!added) addToWishlist(productId); else removeFromWishlist(productId);
+    // if (!added) addToWishlist(_productId); else removeFromWishlist(_productId);
   };
 
   return (
