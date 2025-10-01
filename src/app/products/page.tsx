@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import React from 'react'
 import { getProductById } from '@/lib/api'
 import { notFound } from 'next/navigation'
@@ -22,3 +23,46 @@ return (
 </div>
 )
 }
+=======
+"use client";
+import React from "react";
+import ProductCard, { Product } from "@/components/ProductCard";
+import "./products.css";
+
+// أسماء الصور التسعة
+const imageNames = [
+  "Cam",
+  "iPhone15",
+  "Laptop1",
+  "Laptop2",
+  "PlayStation",
+  "PlayStation5",
+  "shose",
+  "shose2",
+  "headphone",
+];
+
+// إنشاء 30 منتج مع تكرار الصور
+const products: Product[] = Array.from({ length: 100 }, (_, i) => {
+  const imgIndex = i % imageNames.length; // يكرر الصور التسعة
+  return {
+    id: i + 1,
+    name: `Product ${i + 1}`,
+    price: Math.floor(Math.random() * 2000) + 50, // سعر عشوائي
+    image: `/images/${imageNames[imgIndex]}.jpg`,
+  };
+});
+
+export default function ProductsPage() {
+  return (
+    <div className="products-container">
+      <h1 className="products-title">All Products</h1>
+      <div className="products-grid">
+        {products.map((product) => (
+          <ProductCard key={product.id} product={product} />
+        ))}
+      </div>
+    </div>
+  );
+}
+>>>>>>> a9c00fe (first commit)

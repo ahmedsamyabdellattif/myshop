@@ -1,0 +1,16 @@
+.wishlist-btn {
+  background: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+  color: #555;
+}
+
+.wishlist-btn:hover {
+  color: #b12704; /* لون أحمر عند المرور */
+}
+
+.wishlist-btn.added {
+  color: #b12704; /* لون أحمر إذا مضاف */
+}

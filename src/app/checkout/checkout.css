@@ -1,0 +1,67 @@
+/* Container */
+.container {
+  max-width: 1024px;
+  margin: 0 auto;
+  padding: 2rem 1rem; /* py-8 */
+}
+
+/* Page Title */
+.container h1 {
+  font-size: 1.5rem; /* text-2xl */
+  font-weight: 700; /* font-bold */
+  margin-bottom: 1.5rem; /* mb-6 */
+  text-align: center;
+}
+
+/* Form Box */
+form {
+  width: 100%;
+  max-width: 400px; /* عرض متساوي */
+  margin: 0 auto;   /* وسط الصفحة عرضياً */
+  background-color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1); /* ظل ناعم */
+  padding: 2rem; /* padding مريح */
+  border-radius: 0.75rem; /* حواف ناعمة */
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem; /* مسافة متساوية بين الحقول */
+}
+
+/* Form Labels */
+form label {
+  display: block;
+  margin-bottom: 0.25rem; /* mb-1 */
+  font-weight: 500; /* font-medium */
+}
+
+/* Form Inputs */
+form input[type="text"] {
+  width: 100%;
+  border: 1px solid #d1d5db; /* border-gray-300 */
+  border-radius: 0.375rem; /* rounded-md */
+  padding: 0.5rem 0.75rem; /* px-3 py-2 */
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+form input[type="text"]:focus {
+  border-color: #047857; /* emerald-700 */
+  box-shadow: 0 0 0 1px #047857;
+}
+
+/* Submit Button */
+form button[type="submit"] {
+  width: 100%;
+  background-color: #047857; /* emerald-700 */
+  color: white;
+  padding: 0.5rem 0;
+  border-radius: 0.375rem; /* rounded-md */
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+form button[type="submit"]:hover {
+  background-color: #065f46; /* emerald-800 */
+}

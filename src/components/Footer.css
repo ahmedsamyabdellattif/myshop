@@ -1,0 +1,13 @@
+.footer {
+  background-color: #047857; /* emerald-700 */
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  z-index: 100; /* للتأكد أنه فوق كل شيء */
+}

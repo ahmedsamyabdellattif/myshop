@@ -1,0 +1,63 @@
+/* auth.css */
+.container {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 2rem;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #111;
+}
+
+form input {
+  width: 100%;
+  padding: 0.8rem;
+  margin-bottom: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+form button {
+  width: 100%;
+  padding: 0.8rem;
+  background-color: #22c55e; /* أخضر */
+  color: #fff;
+  font-size: 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+form button:hover {
+  background-color: #16a34a;
+}
+
+p.text-center {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+p.text-center a {
+  color: #3b82f6; /* أزرق */
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+p.text-center a:hover {
+  text-decoration: underline;
+  color: #1e40af;
+}
+
+.space-y-4 > * + * {
+  margin-top: 1rem;
+}
