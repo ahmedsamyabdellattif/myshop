@@ -36,4 +36,11 @@ export function getProducts(): Product[] {
   return productsList;
 }
 
-export type { Product };
+// دالة جديدة لإرجاع منتج بالـ id
+export function getProductById(id: number): Product {
+  const product = productsList.find((p) => p.id === id);
+  if (!product) throw new Error("Product not found");
+  return product;
+}
+
+export type { Product, Category };
